@@ -1,0 +1,188 @@
+{
+  "kelas_1_2": [
+    {
+      "id": "lvl1_1",
+      "question": "Apa warna bendera negara Indonesia?",
+      "answers": ["Merah dan Putih", "Putih dan Merah", "Merah dan Biru"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl1_2",
+      "question": "Negara tempat kita tinggal bernama...",
+      "answers": ["Malaysia", "Indonesia", "Singapura"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl1_3",
+      "question": "Burung lambang negara Indonesia adalah...",
+      "answers": ["Burung Elang", "Burung Merpati", "Burung Garuda"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl1_4",
+      "question": "Lagu kebangsaan kita berjudul...",
+      "answers": ["Indonesia Raya", "Halo-Halo Bandung", "Garuda Pancasila"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl1_5",
+      "question": "Tanggal berapa kita merayakan kemerdekaan?",
+      "answers": ["21 April", "17 Agustus", "10 November"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl1_6",
+      "question": "Lomba memanjat pohon pinang yang licin disebut...",
+      "answers": ["Panjat Tebing", "Panjat Pinang", "Lari Karung"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl1_7",
+      "question": "Warna merah pada bendera artinya...",
+      "answers": ["Suci", "Takut", "Berani"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl1_8",
+      "question": "Warna putih pada bendera artinya...",
+      "answers": ["Suci", "Berani", "Marah"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl1_9",
+      "question": "Presiden pertama Indonesia adalah...",
+      "answers": ["Pak Suharto", "Pak Jokowi", "Pak Soekarno"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl1_10",
+      "question": "Ibu kota negara Indonesia saat ini adalah...",
+      "answers": ["Surabaya", "Jakarta", "Bandung"],
+      "correctAnswerIndex": 1
+    }
+  ],
+  "kelas_3_4": [
+    {
+      "id": "lvl2_1",
+      "question": "Tahun berapa Indonesia merdeka?",
+      "answers": ["1945", "1955", "1990"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl2_2",
+      "question": "Siapakah yang menjahit bendera Merah Putih pertama kali?",
+      "answers": ["R.A. Kartini", "Ibu Fatmawati", "Cut Nyak Dien"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl2_3",
+      "question": "Siapakah pencipta lagu Indonesia Raya?",
+      "answers": ["W.R. Supratman", "Ismail Marzuki", "C. Simanjuntak"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl2_4",
+      "question": "Semboyan negara Indonesia adalah...",
+      "answers": ["Tut Wuri Handayani", "Bhinneka Tunggal Ika", "Maju Tak Gentar"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl2_5",
+      "question": "Naskah yang dibacakan saat kemerdekaan disebut naskah...",
+      "answers": ["UUD 1945", "Pancasila", "Proklamasi"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl2_6",
+      "question": "Bhinneka Tunggal Ika artinya...",
+      "answers": ["Berbeda-beda tetapi satu jua", "Bersatu kita teguh", "Maju terus pantang mundur"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl2_7",
+      "question": "Pahlawan wanita dari Jepara adalah...",
+      "answers": ["Dewi Sartika", "R.A. Kartini", "Cut Meutia"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl2_8",
+      "question": "Simbol sila pertama Pancasila adalah...",
+      "answers": ["Pohon Beringin", "Rantai Emas", "Bintang"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl2_9",
+      "question": "Hari Pahlawan diperingati setiap tanggal...",
+      "answers": ["10 November", "2 Mei", "1 Juni"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl2_10",
+      "question": "Siapakah wakil presiden pertama Indonesia?",
+      "answers": ["B.J. Habibie", "Moh. Hatta", "Adam Malik"],
+      "correctAnswerIndex": 1
+    }
+  ],
+  "kelas_5_6": [
+    {
+      "id": "lvl3_1",
+      "question": "Siapakah yang mengetik naskah Proklamasi?",
+      "answers": ["Sayuti Melik", "Sukarni", "Ahmad Soebardjo"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl3_2",
+      "question": "Peristiwa penculikan Soekarno-Hatta oleh golongan muda disebut...",
+      "answers": ["Peristiwa Madiun", "Peristiwa Rengasdengklok", "Bandung Lautan Api"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl3_3",
+      "question": "Kota manakah yang dijuluki Kota Pahlawan?",
+      "answers": ["Semarang", "Medan", "Surabaya"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl3_4",
+      "question": "Panglima besar yang memimpin perang gerilya adalah...",
+      "answers": ["Jenderal Sudirman", "Jenderal A. Yani", "Bung Tomo"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl3_5",
+      "question": "Jepang menyerah kepada Sekutu setelah kota Hiroshima dan Nagasaki di...",
+      "answers": ["Bom Atom", "Serbu Tentara", "Bakar"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl3_6",
+      "question": "Di mana teks Proklamasi dibacakan?",
+      "answers": ["Istana Negara", "Jalan Pegangsaan Timur 56", "Lapangan Ikada"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl3_7",
+      "question": "Organisasi yang dibentuk Jepang untuk mempersiapkan kemerdekaan adalah...",
+      "answers": ["VOC", "BPUPKI", "NATO"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": "lvl3_8",
+      "question": "Belanda mengakui kedaulatan Indonesia pada tahun 1949 melalui...",
+      "answers": ["Perjanjian Linggarjati", "Perjanjian Renville", "KMB (Konferensi Meja Bundar)"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": "lvl3_9",
+      "question": "Sumpah Pemuda terjadi pada tanggal...",
+      "answers": ["28 Oktober 1928", "17 Agustus 1945", "20 Mei 1908"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": "lvl3_10",
+      "question": "Siapakah tokoh yang merobek warna biru pada bendera Belanda di Surabaya?",
+      "answers": ["Bung Karno", "Arek-arek Suroboyo", "Tentara Sekutu"],
+      "correctAnswerIndex": 1
+    }
+  ]
+}
